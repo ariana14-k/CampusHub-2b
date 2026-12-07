@@ -1,0 +1,80 @@
+<!DOCTYPE html> 
+<html>
+    <head>
+        <title>Javascript</title>
+
+        <style>
+            .highlight {
+                background-color: lightblue;
+                padding: 10px;
+            }
+        </style>
+    </head>
+
+    <body>
+        <h1 id="heading">Hyrje ne Javascript!</h1>
+
+        <p 
+            onmouseover="this.style.color='blue'"
+            onmouseout="this.style.color='black'"
+        id="message">Old message</p>
+
+        <img id="eventImage" src="images/event1.jpg" width="300">
+
+        <button type="button" onclick="changeMessage()">Change message</button>
+
+        <select onchange="showSelection(this.value)">
+            <option value="">Choose an event</option>
+            <option value="workshop">Workshop</option>
+            <option value="hackathon">Hackathon</option>
+        </select>
+
+        <input type="text" onkeydown="console.log('A key was pressed')" >
+
+
+        <form onsubmit="showFormMessage()">
+            <input type="text" placeholder="your name">
+            <button type="submit">Submit</button>
+        </form>
+
+        <button id="myButton">Click me</button>
+
+        <p class="text">Teksti 1</p>
+        <p class="text">Teksti 2</p>
+        <p class="text">Teksti 3</p>
+
+        <div id="events"></div>
+
+        <section class="event-card">
+
+            <h2>Upcoming Events</h2>
+
+            <p>
+                Discover upcoming events happening on campus.
+            </p>
+
+            <a href="events.html">View all events</a>
+
+        </section>
+        <button type="button" id="add-highlight">Add highlight</button>
+        <button type="button" id="remove-highlight">Remove highlight</button>
+        <button type="button" id="toggle-highlight">Toggle highlight</button>
+
+
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your name">
+            <input type="email" id="email" placeholder="your email">
+            <textarea id="message-text" placeholder="Your message"></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+
+        <div id="posts"></div>
+        <!-- <script>
+            console.log("Hello Javascript");
+        </script> -->
+
+        <script src="script.js" defer></script>
+        <script src="script2.js" defer></script>
+    </body>
+</html>
